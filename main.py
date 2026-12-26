@@ -8,8 +8,9 @@ line can be inspected without special permissions.
 import os
 
 LINE = (
-    "Sorry, I wasn't asleep — I was testing if this meeting could run "
-    "without me; the drool says it can, yet I still got three action items."
+    "Sorry, I wasn't asleep — I was stress-testing whether this meeting "
+    "could run without me; the drool confirms it can, yet I somehow got "
+    "three action items."
 )
 
 
